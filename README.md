@@ -7,7 +7,7 @@ A robust backend for managing user wallets, currency transactions, and voucher r
 The following is the hand-drawn component-based architecture diagram
 showing controllers, services, wallet flow, and reward redemption logic.
 
-![Architecture Diagram](docs/architecture-diagram.png)
+![Architecture Diagram](docs/architecture-diagram.jpg)
 
 
 ## Features
